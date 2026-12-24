@@ -58,6 +58,19 @@
 `multimodal AI` · `deep learning` · `cybersecurity` · `speech processing` · `computer vision` · `networking` · `cloud & data`
 
 ---
+### a little activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/aus2005/aus2005/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/aus2005/aus2005/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/aus2005/aus2005/output/github-contribution-grid-snake.svg"
+      width="100%">
+  </picture>
+</p>
 
 <div align="center">
 
